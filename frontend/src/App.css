@@ -1,0 +1,55 @@
+.app {
+  text-align: center;
+  margin: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.dashboard {
+  background: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.form input {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form button {
+  padding: 10px;
+  background: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.form button:hover {
+  background: #0097a7;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.switch {
+  margin-top: 10px;
+  color: #00bcd4;
+  cursor: pointer;
+}
